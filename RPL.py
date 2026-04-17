@@ -1,4 +1,3 @@
-# Data menu menggunakan dictionary (lebih jelas)
 menu_items = {
     "kopi": 10000,
     "teh": 8000,
